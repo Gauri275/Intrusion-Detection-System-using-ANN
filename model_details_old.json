@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.7753282469836764,
+  "precision": 0.976213830308975,
+  "recall": 0.6204316995246629,
+  "f1_score": 0.7586831197293821,
+  "parameters": 199937,
+  "architecture": "512-256-128-64-32-1",
+  "optimizer": "Adam (lr=0.001, with decay)",
+  "epochs_trained": 150,
+  "batch_size": 64,
+  "dataset": "NSL-KDD",
+  "improvements": [
+    "Deeper architecture (6 layers)",
+    "Learning rate reduction",
+    "Early stopping",
+    "Balanced class weights",
+    "Batch normalization",
+    "Dropout regularization"
+  ],
+  "training_date": "2025-11-08T20:13:29.118561"
+}
